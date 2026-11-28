@@ -2,6 +2,11 @@
 
 Use Lively Wallpaper to set effects from AI launch pages as your desktop background.
 
+<img width="2560" height="1598" src="https://github.com/user-attachments/assets/a5d2e959-0aff-443c-bfdd-7b0e3fc4ea1a" />
+
+<img width="2560" height="902" src="https://github.com/user-attachments/assets/63c0c419-55ef-4d06-908c-4b66d4bdcc66" />
+
+
 ## Wallpapers
 
 | Name | Effect | Source |
