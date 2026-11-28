@@ -1,2 +1,29 @@
 # ai-launch-wallpapers
- Live desktop wallpapers for Lively Wallpaper, recreating animated effects from AI model and product launch pages — mostly from the official OpenAI and Anthropic websites.
+
+Use Lively Wallpaper to set effects from AI launch pages as your desktop background.
+
+## Wallpapers
+
+| Name | Effect | Source |
+|---|---|---|
+| **GPT-6.1 Sol** | Stars orbiting a glowing sun, in warm orange and cool blue, with light twinkle and pointer scatter. | [GPT-6.1 Sol release page](https://openai.com/index/introducing-gpt-6-1-sol/) |
+| **GPT-6.1 Terra** | A rotating Earth with blue oceans and white clouds, lit from one side by warm sunlight, with a thin blue atmospheric rim. | [GPT-6.1 Terra release page](https://openai.com/index/introducing-gpt-6-1-terra/) |
+| **GPT-6.2 Astra & Sol** | A golden stream of stars ends in a sun, and an icy blue stream ends in a bright star. | [GPT-6.2 Astra & Sol release page](https://openai.com/index/introducing-gpt-6-2-astra-sol/) |
+| **GPT-6 Astra** | A six-lobed spiral of small stars on a dark blue background. Drag to rotate it. | [GPT-6 Astra page](https://openai.com/index/gpt-6-astra/) |
+| **Claude Sonnet 5.5** | Earth seen through a spacecraft window: curved horizon with clouds and ocean, stars outside, cycling between day and night. | [Claude Sonnet 5.5 page](https://www.anthropic.com/claude-sonnet-5-5) |
+| **Claude Fable 5.2 & Mythos 5.2** | A glowing sun cresting a planet's curved horizon: a violet atmosphere band, a warm rim, and a soft flare against a dark sky. | [Fable 5.2 / Mythos 5.2 page](https://www.anthropic.com/claude-fable-and-mythos-5-2) |
+| **Cyber at the Frontier** | Code symbols drift above a glowing planet horizon while a warm sun rises through them. | [Cyber at the Frontier page](https://openai.com/cyber-at-the-frontier/) |
+
+## How to use
+
+Make sure Lively Wallpaper is already installed, then copy each wallpaper folder into:
+
+```
+%LOCALAPPDATA%\Lively Wallpaper\Library\wallpapers\
+```
+
+Then, restart Lively and pick the wallpaper.
+
+## Notice
+
+The original page designs, effects and assets belong to **OpenAI** and **Anthropic**. For personal desktop use only.
