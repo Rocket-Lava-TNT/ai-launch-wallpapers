@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sol · Orbiting Stars</title>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+    #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+    /* The official 6.1 hero is a 320/153 band, not the full viewport.
+       Keeping that host aspect is what makes the sun (halfSize) the
+       official size instead of a screen-tall white disc. */
+    #stage {
+      position: relative;
+      width: min(100vw, calc(100vh * 320 / 153));
+      aspect-ratio: 320 / 153;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 110%, #0c1c29, #030a0f 70%);
+      -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        rgb(0 0 0 / 16%) 3%,
+        rgb(0 0 0 / 52%) 7%,
+        rgb(0 0 0 / 88%) 11%,
+        #000 16%,
+        #000 68%,
+        rgb(0 0 0 / 88%) 75%,
+        rgb(0 0 0 / 52%) 84%,
+        rgb(0 0 0 / 16%) 92%,
+        transparent
+      );
+      mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        rgb(0 0 0 / 16%) 3%,
+        rgb(0 0 0 / 52%) 7%,
+        rgb(0 0 0 / 88%) 11%,
+        #000 16%,
+        #000 68%,
+        rgb(0 0 0 / 88%) 75%,
+        rgb(0 0 0 / 52%) 84%,
+        rgb(0 0 0 / 16%) 92%,
+        transparent
+      );
+    }
+    #sky {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <div id="stage">
+      <canvas id="sky"></canvas>
+    </div>
+  </div>
+  <script src="sol.js"></script>
+</body>
+</html>
