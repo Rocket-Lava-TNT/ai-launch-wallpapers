@@ -1,0 +1,13 @@
+{
+  "timeOfDay": {
+    "type": "dropdown",
+    "text": "Time of day",
+    "value": 3,
+    "items": [
+      "Noon",
+      "Night",
+      "Morning",
+      "Current time"
+    ]
+  }
+}

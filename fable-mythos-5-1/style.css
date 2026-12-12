@@ -1,0 +1,6 @@
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #0b0d12; }
+#hero { position: fixed; inset: 0; }
+.fx-hero { position: fixed; inset: 0; overflow: clip; isolation: isolate; }
+.fx-hero-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: 0; transition: opacity .6s cubic-bezier(.22,.61,.36,1); }
+.fx-hero-canvas.drawn { opacity: 1; }
+.fx-hero-looks, .fx-hero-unsupported { display: none; }
