@@ -19,6 +19,7 @@ Use Lively Wallpaper to set effects from AI launch pages as your desktop backgro
 | **GPT-6.1 Sol** | Stars orbiting a glowing sun, in warm orange and cool blue, with light twinkle and pointer scatter. | [GPT-6.1 Sol release page](https://openai.com/index/introducing-gpt-6-1-sol/) |
 | **GPT-6.1 Terra** | A rotating Earth with blue oceans and white clouds, lit from one side by warm sunlight, with a thin blue atmospheric rim. | [GPT-6.1 Terra release page](https://openai.com/index/introducing-gpt-6-1-terra/) |
 | **GPT-6.2 Astra & Sol** | A golden stream of stars ends in a sun, and an icy blue stream ends in a bright star. | [GPT-6.2 Astra & Sol release page](https://openai.com/index/introducing-gpt-6-2-astra-sol/) |
+| **GPT-6.3 Astra** | A dark star field around a bright central star, slowly drifting. | [GPT-6.3 Astra page](https://openai.com/index/introducing-gpt-6-3-astra/) |
 
 ## How to use
 
