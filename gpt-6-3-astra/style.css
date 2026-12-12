@@ -1,0 +1,6 @@
+html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #05080f; }
+#root, .jfLD8q_hero { position: fixed; inset: 0; width: auto; height: auto; }
+.jfLD8q_hero { overflow: clip; isolation: isolate; background: #05080f; }
+.jfLD8q_sky { position: absolute; inset: 0; }
+.jfLD8q_sky canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.jfLD8q_title, .jfLD8q_model { display: none; }
